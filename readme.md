@@ -1,4 +1,4 @@
-# demo for assessment 2: Console app Employee Mgmt System.
+# demo for assessment 2: Console app Payroll Mgmt System.
 - A simple console application made by Arpan: 985989, Puspa: 988195 and Aakash: 988233.
 
 # How to use the application
